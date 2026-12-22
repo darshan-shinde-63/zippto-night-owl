@@ -7,4 +7,6 @@ plotly
 streamlit
 openpyxl
 pyarrow
-jupyter
+
+
+tabulate
